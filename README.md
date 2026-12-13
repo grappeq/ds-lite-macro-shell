@@ -23,6 +23,7 @@ The same parts as drawn:
 | **Battery cover** | Screws onto the rear shell. |
 | **Volume and power sliders** | Small parts that replace the stock plastic sliders. |
 | **Screen lens** | A clear cover for the screen, cut from acrylic. |
+| **Skådis holder** | Optional. A 3D-printed tray that shows the console on an IKEA Skådis pegboard. |
 
 You also need a DS Lite to take the insides from, 12 small screws and 2 pins. The list is in the [build guide](docs/build-guide.md).
 
@@ -46,6 +47,7 @@ Everything is in [`models/`](models/). STL is for printing, STEP is for CAD and 
 | Battery cover | `ds-lite-macro-battery-cover-v12` | **Machined** |
 | Sliders | `sliders/volume-slider`, `sliders/power-slider` | **Printed, they fit, and machined** from brass |
 | Lens | `lens/` | **Machined** from 2 mm acrylic. Fits faceplate v11 and v12 |
+| Skådis holder | [`skadis-holder/`](models/skadis-holder/README.md) | **Printed**, and it works. For 3D printing only |
 
 For printing, use a plain-front faceplate: the dots are meant for a cutter.
 
@@ -101,4 +103,4 @@ The parts were designed, and the toolpaths built, with Claude (Anthropic) drivin
 
 Details are in [LICENSE.md](LICENSE.md).
 
-This project is not affiliated with or endorsed by Nintendo. "Game Boy" and "Nintendo DS" are Nintendo's trademarks, used here only to say what the parts fit.
+This project is not affiliated with or endorsed by Nintendo or IKEA. "Game Boy" and "Nintendo DS" are Nintendo's trademarks and "Skådis" is IKEA's, used here only to say what the parts fit.

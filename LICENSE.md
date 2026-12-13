@@ -19,7 +19,7 @@ These files are modified copies of the 4-button faceplate from https://github.co
 
 - `models/ds-lite-macro-faceplate-v11*.step` / `.stl` and `models/ds-lite-macro-faceplate-v12*.step` / `.stl`
 - `cnc/faceplate/fusion/faceplate-v11-combo-grips.f3d`, and `cnc/sliders/fusion/sliders-brass-cam.f3d`, which has the faceplate in it for reference
-- the picture of the faceplate, `docs/images/readme/faceplate-front.png`
+- the pictures made from the faceplate model, `docs/images/readme/faceplate-front.png` and `docs/images/readme/skadis-holder.jpg`
 
 The original is under the MIT licence. MIT allows changed copies to be shared under other terms, so the modified faceplate is offered under CC BY-NC-SA 4.0 like the rest of the models. The one condition MIT sets is that its notice stays with every copy or substantial portion, so **keep the notice below with any copy of the faceplate files**, changed or not.
 
